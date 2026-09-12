@@ -51,9 +51,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-org/ragshield"
-Repository = "https://github.com/your-org/ragshield"
-Issues = "https://github.com/your-org/ragshield/issues"
+Homepage = "https://github.com/NiketX05/Ragshield"
+Repository = "https://github.com/NiketX05/Ragshield"
+Issues = "https://github.com/NiketX05/Ragshield/issues"
 
 [tool.setuptools.packages.find]
 include = ["ragshield*"]
